@@ -22,5 +22,10 @@
                 username: 'rawenmeddeb80@gmail.com',
                 password: 'Bacsciences2025@@', 
                 name: 'Rawen' 
+            },
+            { 
+                username: 'tester214@sahllearn.org',
+                password: 'Test214@M', 
+                name: 'tester214' 
             }
         ];
